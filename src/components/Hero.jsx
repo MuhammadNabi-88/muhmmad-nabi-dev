@@ -2,10 +2,11 @@ import { useEffect, useState } from "react";
 import { profile } from "../data/projects";
 
 const phrases = [
-  "From Metzingen.",
+  "HTML CSS & JavaScript.",
+  "Full Stack Dev.",
   "Web-App Developer.",
   "Java & Spring Boot.",
-  "React & JavaScript."
+  "React & TypeScript."
 ];
 
 const reducedMotion =

@@ -84,6 +84,7 @@ export const projects = [
   title: "SuperAnzeigen 🟢 Marketplace",
   categories: ["java"],
   art: "grid",
+  //  image: "/projects/Home.png",
   description:
     "Full-stack classified ads platform like Kleinanzeigen. Create listings with up to 10 photos, search, filter by category, price and city, view details, and manage your own ads.",
   technologies: ["Spring Boot", "Thymeleaf", "JPA", "PostgreSQL", "Render"],
