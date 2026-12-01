@@ -10,6 +10,14 @@ const github = profile.github;
 
 // One entry per technology section, in display order.
 export const categories = [
+     {
+    id: "react",
+    title: "React & TypeScript",
+    stack: "React, TypeScript",
+    blurb: "Component-based interfaces, API integrations and responsive layouts.",
+    accent: "#0A97B8",
+    tint: "#D9F2F8"
+  },
   {
     id: "java",
     title: "Java Development",
@@ -18,14 +26,7 @@ export const categories = [
     accent: "#2F5BFF",
     tint: "#E3EAFF"
   },
-   {
-    id: "react",
-    title: "React & TypeScript",
-    stack: "React, TypeScript",
-    blurb: "Component-based interfaces, API integrations and responsive layouts.",
-    accent: "#0A97B8",
-    tint: "#D9F2F8"
-  },
+
   {
     id: "javascript",
     title: "JavaScript Applications",
@@ -78,6 +79,17 @@ export const projects = [
     demo: "https://worksnetz.onrender.com/",
     github
   },
+  {
+  id: "superanzeigen",
+  title: "SuperAnzeigen 🟢 Marketplace",
+  categories: ["java"],
+  art: "grid",
+  description:
+    "Full-stack classified ads platform like Kleinanzeigen. Create listings with up to 10 photos, search, filter by category, price and city, view details, and manage your own ads.",
+  technologies: ["Spring Boot", "Thymeleaf", "JPA", "PostgreSQL", "Render"],
+  demo: "https://superanzeigen-v1.onrender.com/",
+  github: "https://github.com/muhammadnabi-88/superanzeigen",
+},
   {
     id: "expense-desktop",
     title: "Expense Manager – Desktop",
