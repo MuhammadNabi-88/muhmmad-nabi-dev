@@ -56,17 +56,20 @@ export const categories = [
 // art: which sketch the generated preview uses until you add a real screenshot.
 // image: optional. Put a PNG/JPG in /public/projects and set e.g. "/projects/moneta.png".
 export const projects = [
-  {
-    id: "moneta",
-    title: "Moneta – Expense Manager",
+
+    {
+    id: "expense-manager",
+    title: "Expense Manager – Personal Finance Tracker",
     categories: ["java"],
-    art: "chart",
+    art: "list",
+    image: "/projects/worksnetz.png",
     description:
-      "Full-stack expense tracker with a Spring Boot REST API, JPA persistence and a responsive dashboard with charts.",
-    technologies: ["Java 21", "Spring Boot", "REST API", "JPA", "PostgreSQL", "Docker"],
-    demo: "#",
-    github // TODO: link the Moneta repository, e.g. `${github}/moneta-expense-manager`
+      "Full-stack expense manager to track income and expenses with categories, monthly overview, balance & savings rate, and charts. Search & filter transactions, edit and delete with validation. Money handled with BigDecimal, REST API with Spring Data JPA.",
+    technologies: ["Java", "Spring Boot", "JavaScript", "PostgreSQL", "Chart.js", "Docker"],
+    demo: "https://expense-manager-09ud.onrender.com/",
+    github
   },
+
   {
     id: "worksnetz",
     title: "Worksnetz – Job Board",
@@ -84,24 +87,15 @@ export const projects = [
   title: "SuperAnzeigen 🟢 Marketplace",
   categories: ["java"],
   art: "grid",
-  //  image: "/projects/Home.png",
+   image: "/projects/Home.png",
   description:
     "Full-stack classified ads platform like Kleinanzeigen. Create listings with up to 10 photos, search, filter by category, price and city, view details, and manage your own ads.",
   technologies: ["Spring Boot", "Thymeleaf", "JPA", "PostgreSQL", "Render"],
   demo: "https://superanzeigen-v1.onrender.com/",
-  github: "https://github.com/muhammadnabi-88/superanzeigen",
+  github
 },
-  {
-    id: "expense-desktop",
-    title: "Expense Manager – Desktop",
-    categories: ["java"],
-    art: "grid",
-    description:
-      "Desktop expense manager using Java OOP, file handling and financial calculations.",
-    technologies: ["Java", "Swing", "OOP"],
-    demo: "#",
-    github
-  },
+
+//  Second Group
   {
     id: "finora",
     title: "Finance Tracker Dashboard",
@@ -135,6 +129,8 @@ export const projects = [
     demo: "https://muhammadnabi-88.github.io/-FlyMetzingen-/",
     github
   },
+
+  //  third Group
    {
     id: "dashboard",
     title: "FinancePro Dashboard",
@@ -168,6 +164,8 @@ export const projects = [
     demo: "https://muhammadnabi-88.github.io/metzingen-business-solutions/",
     github
   },
+
+  //  PHP Group
   {
     id: "maison-shop",
     title: "Maison & Co. – Shop System",
