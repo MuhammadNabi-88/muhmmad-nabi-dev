@@ -6,7 +6,7 @@ const phrases = [
   "Full Stack Dev.",
   "Web-App Developer.",
   "Java & Spring Boot.",
-  "React & TypeScript."
+  "React & TypeScript.",
 ];
 
 const reducedMotion =
@@ -28,7 +28,9 @@ function useTypewriter(list) {
       setStep((s) => {
         const text = list[s.word];
         if (!s.deleting) {
-          return s.length < text.length ? { ...s, length: s.length + 1 } : { ...s, deleting: true };
+          return s.length < text.length
+            ? { ...s, length: s.length + 1 }
+            : { ...s, deleting: true };
         }
         return s.length > 0
           ? { ...s, length: s.length - 1 }
@@ -61,20 +63,119 @@ function Hero() {
           applications with Java, Spring Boot, React and JavaScript, from the
           database to the interface.
         </p>
+
+        {/*  bring it new for superAnzeigen */}
         <div className="hero-actions">
+          <a
+            href="https://www.superanzeigen.de/"
+            target="_blank"
+            rel="noreferrer"
+            className="btn primary"
+          >
+            🚀 Live Demo: SuperAnzeigen
+          </a>
+          <a href="#projects" className="btn ghost">
+            View projects
+          </a>
+          <a
+            href={profile.github}
+            target="_blank"
+            rel="noreferrer"
+            className="btn ghost"
+          >
+            GitHub profile
+          </a>
+        </div>
+
+        {/* FEATURED PROJECT - HR sees this immediately */}
+        <a
+          href="https://www.superanzeigen.de/"
+          target="_blank"
+          rel="noreferrer"
+          className="featured-banner"
+          style={{
+            display: "block",
+            marginTop: "22px",
+            padding: "16px 18px",
+            borderRadius: "14px",
+            background: "#0f172a",
+            color: "white",
+            textDecoration: "none",
+            border: "1px solid #334155",
+          }}
+        >
+          <span
+            style={{
+              fontSize: "12px",
+              letterSpacing: "1.5px",
+              color: "#facc15",
+              fontWeight: "700",
+            }}
+          >
+            ⭐ FEATURED PROJECT
+          </span>
+          <span
+            style={{
+              display: "block",
+              fontSize: "20px",
+              fontWeight: "800",
+              marginTop: "4px",
+            }}
+          >
+            SuperAnzeigen - Full-Stack Marketplace
+          </span>
+          <span
+            style={{
+              display: "block",
+              fontSize: "14px",
+              opacity: "0.85",
+              marginTop: "4px",
+              lineHeight: "1.5",
+            }}
+          >
+            Like Kleinanzeigen: Create ads, search & filter, upload photos,
+            login, favorites. React + Supabase + PostgreSQL.
+          </span>
+          <span
+            style={{
+              display: "block",
+              marginTop: "10px",
+              fontWeight: "700",
+              color: "#93c5fd",
+            }}
+          >
+            View Live Demo → superanzeigen.de
+          </span>
+        </a>
+
+        {/* ************************* */}
+
+        {/* <div className="hero-actions">
           <a href="#projects" className="btn primary">View projects</a>
           <a href={profile.github} target="_blank" rel="noreferrer" className="btn ghost">
             GitHub profile
           </a>
-        </div>
+        </div> */}
       </div>
 
       <aside className="hero-status" aria-label="Availability">
-        <p className="status-title"><span className="status-dot" />Open to new roles</p>
+        <p className="status-title">
+          <span className="status-dot" />
+          Open to new roles
+        </p>
         <dl>
-          <div><dt>Focus</dt><dd>Full-stack and front-end development</dd></div>
-          <div><dt>Main stack</dt><dd>Java, Spring Boot, React, JavaScript</dd></div>
-          <div><dt>Location</dt><dd>Metzingen, Germany</dd></div>
+          <div>
+            <dt>Focus</dt>
+            <dd>Full-stack and front-end development</dd>
+          </div>
+          <div>
+            <dt>Main stack</dt>
+            <dd>Java, Spring Boot, React, JavaScript</dd>
+          </div>
+          <div>
+            <dt>Location</dt>
+            <dd>Metzingen, Germany</dd>
+          </div>
         </dl>
       </aside>
     </section>
