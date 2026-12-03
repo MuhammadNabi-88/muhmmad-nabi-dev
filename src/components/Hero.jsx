@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { profile } from "../data/projects";
 
 const phrases = [
+  "SuperAnzeigen Marketplace.",
   "HTML CSS & JavaScript.",
   "Full Stack Dev.",
   "Web-App Developer.",
